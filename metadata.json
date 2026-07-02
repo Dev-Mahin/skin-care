@@ -1,0 +1,6 @@
+{
+  "name": "Premium Skincare Landing Page",
+  "description": "A highly attractive, premium, and high-converting e-commerce single-page landing page for a skincare brand operating in Bangladesh, featuring dynamic product filtering, and a seamless 1-click cash-on-delivery checkout system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
